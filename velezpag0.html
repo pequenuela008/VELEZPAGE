@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet"href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <meta charser="utf-8">
+    <title> PRESENTACIÓN</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <li class="nav-item active"></li>
+        <a class="navbar-brand" href="index.velez.html">INICIO</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag0.html">PERFIL<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag1.html">PRODUCTOS<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag2.html">PROMOCIONES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag3.html">TUTORIALES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag4.html">REDES SOCIALES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag5.html">PEDIDOS<span class="sr-only">(current)</span></a>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0" onsubmit="return redirigir(event)">
+  <input 
+    id="busqueda"
+    class="form-control mr-sm-2" 
+    type="search" 
+    placeholder="Buscar"
+    required
+  >
+
+  <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+    BUSCAR
+  </button>
+</form>
+
+<script>
+function redirigir(e) {
+  e.preventDefault();
+
+  let valor = document.getElementById("busqueda").value.toLowerCase();
+
+  if (valor.includes("inicio")) {
+    window.location.href = "index.velez.html";
+  } else if (valor.includes("articulo")) {
+    window.location.href = "velezpag1.html";
+  } else if (valor.includes("promociones")) {
+    window.location.href = "velezpag2.html";
+  } else if (valor.includes("tutoriales")) {
+    window.location.href = "velezpag3.html";
+  } else if (valor.includes("reseñas") || valor.includes("resenas")) {
+    window.location.href = "velezpag4.html";
+  } else if (valor.includes("pedidos")) {
+    window.location.href = "velezpag5.html";
+  } else if (valor.includes("presentación")) {
+    window.location.href = "velezpag0.html";
+    alert("No se encontró la búsqueda");
+  }
+}
+</script>
+        </div>
+      </nav>      
+    <div class="contenedor">
+        <header>
+
+        </header>
+        
+        <main>
+            <div class="perfil">
+                <img src="img/perfil.jpg" alt="">
+            </div>
+            <div class="texto">
+                <h2>Alvarez Arroyo y Velez Cruz</h2>
+            <p>
+                Bienvenidos a REPOSTERIA T Y V
+                LA MEJOR REPOSTERIA VEN A POROBAR NUESTROS DELICIOSOS POSTRES. postres llenos de sabor y combinaciones exquisitas.
+                ¿Qué te ofrecemos?
+                Tienda Especializada: Encontraras postres unicos y una extensa variedad de combinaciones.
+                Análisis y Reseñas: prueba nustros postres  no te arrepentiras!!! TENEMOS LOS MEJORES POSTRES A BUEN PRECIO 
+                Todo sobre nuestra tienda: Explora nuestro menu de postres donde encontraras una gran variedad para escojer
+                En REPOSTERIA T Y V, nuestro objetivo es que experimentes una gran variedad de sabores no te quedes sin tu postre!!!</p>
+        <style>
+    .contenedor-botones {
+        display: flex;             
+        justify-content: center;  
+        gap: 15px;                  
+        margin-top: 30px;
+        flex-wrap: wrap;           
+    }
+
+    .boton {
+        padding: 12px 20px;
+        background-color: blue;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+    .boton:hover {
+        background-color: darkgreen;
+    }
+</style>
+</head>
+
+<body>
+
+
+</head>
+
+<body>
+
+<div class="contenedor-cajas">
+
+    <div class="caja">
+        <h3>GALLETAS</h3>
+         <td width=50%><img src="imagenes/galletas.png" WIDTH="100%"></td>
+        <p>Deliciosas y crujientes</p>
+    </div>
+
+    <div class="caja">
+        <h3>BROWNIES</h3>
+         <td width=50%><img src="imagenes/brownies.2.png" WIDTH="100%"></td>
+        <p>Chocolatosos y crujientes</p>
+    </div>
+
+    <div class="caja">
+        <h3>CUPCAKES</h3>
+         <td width=50%><img src="imagenes/cupcakes.2.png" WIDTH="100%"></td>
+        <p>Esponjosos y cualquier sabor</p>
+    </div>
+
+    <div class="caja">
+      <h3>PIE </h3>
+      <td width=50%><img src="imagenes/pie de limon.png" WIDTH="100%"></td>
+     <p>base crujiente con sabor delicioso</p>
+    </div>
+
+    <div class="caja">
+      <h3>MOUSSES</h3>
+      <td width=50%><img src="imagenes/mousses.png" WIDTH="100%"></td>
+     <p>cremosos delicioso</p>
+    </div>
+
+    <div class="caja">
+        <h3>CHURROS</h3>
+         <td width=50%><img src="imagenes/churros.png" WIDTH="100%"></td>
+        <p>crujientes y azucarados</p>
+    </div>
+
+    <div class="caja">
+      <h3>GELATINA</h3>
+      <td width=50%><img src="imagenes/gelatina.png" WIDTH="100%"></td>
+     <p>sabores unicos y sin exceso de azucares</p>
+    </div>
+
+    <div class="caja">
+        <h3>CREPAS</h3>
+         <td width=50%><img src="imagenes/pastel de crepas.png" WIDTH="100%"></td>
+        <p>delicoso y con frutas integradas</p>
+  
+    </div>
+
+    <div class="caja">
+        <h3>CHOCOLATE</h3>
+         <td width=40%><img src="imagenes/cupcake chocolate.png" WIDTH="100%"></td>
+        <p>esponjosos y deliciosos</p>
+    </div>
+
+    <div class="caja">
+        <h3>P.DURAZNO</h3>
+         <td width=50%><img src="imagenes/pie de durazno.png" WIDTH="100%"></td>
+        <p>mermelada de durazno casera</p>
+    </div>
+
+</div>
+
+<div class="contenedor-botones">
+  <a href="index.html" class="boton">INICIO</a>
+  <a href="velezpag1.html" class="boton">PRODUCTOS</a>
+  <a href="velezpag2.html" class="boton">PROMOCIONES</a>
+  <a href="velezpag3.html" class="boton">TUTORIALES</a>
+  <a href="velezpag4.html" class="boton">REDES SOCIALES</a>
+  <a href="velezpag5.html" class="boton">PEDIDOS</a>
+</div>
+
+       <style>
+  .contenedor-cajas {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 1100px;
+      margin: 20px auto;
+      gap: 20px;
+  }
+
+  .caja {
+      width: 180px;
+      height: 300px;
+      background-color: lightblue;
+      text-align: center;
+      border: 2px solid black;
+      padding: 10px; 
+      box-sizing: border-box;
+  }
+</style>
+        <footer>
+            <p >Practica hecha por: Alvarez Arroyo- 02315760 y Velez Cruz 02305535</p>
+
+        </footer>
+    </div>
+</body>
+</html>

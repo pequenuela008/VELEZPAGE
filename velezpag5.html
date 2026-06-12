@@ -1,0 +1,138 @@
+<html>
+<head>
+<title>VELEZPAG5</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+</head>
+<Body></Body> 
+<img src="imagenes/banner reposteria.png" height="70%" width="100%">
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <li class="nav-item active"></li>
+        <a class="navbar-brand" href="index.velez.html">INICIO</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag0.html">PERFIL<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag1.html">PRODUCTOS<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag2.html">PROMOCIONES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag3.html">TUTORIALES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag4.html">REDES SOCIALES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag5.html">PEDIDOS<span class="sr-only">(current)</span></a>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0" onsubmit="return redirigir(event)">
+  <input 
+    id="busqueda"
+    class="form-control mr-sm-2" 
+    type="search" 
+    placeholder="Buscar"
+    required
+  >
+
+  <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+    BUSCAR
+  </button>
+</form>
+
+<script>
+function redirigir(e) {
+  e.preventDefault();
+
+  let valor = document.getElementById("busqueda").value.toLowerCase();
+
+  if (valor.includes("inicio")) {
+    window.location.href = "index.velez.html";
+  } else if (valor.includes("articulo")) {
+    window.location.href = "velezpag1.html";
+  } else if (valor.includes("promociones")) {
+    window.location.href = "velezpag2.html";
+  } else if (valor.includes("tutoriales")) {
+    window.location.href = "velezpag3.html";
+  } else if (valor.includes("reseñas") || valor.includes("resenas")) {
+    window.location.href = "velezpag4.html";
+  } else if (valor.includes("pedidos")) {
+    window.location.href = "velezpag5.html";
+  } else if (valor.includes("presentación")) {
+    window.location.href = "velezpag0.html";
+    alert("No se encontró la búsqueda");
+  }
+}
+</script>
+        </div>
+      </nav> 
+  <div class="container">
+<div class="row">
+<div class="col">
+<font zise="10" color="purple"><b>PEDIDOS AGREGUE SUS DATOS</b></font>
+<form>
+<div class="form-row">
+<div class="form-group col-md-6">
+<label for="inputEmail4">Correo</label>
+<input type="email" class="form-control" id="inputEmail4">
+</div>
+<div class="form-group col-md-6">
+<label for="inputPassword4">Contrase&ntilde;a</label>
+<input type="password" class="form-control" id="inputPassword4">
+</div>
+</div>
+<div class="form-group">
+<label for="inputAddress">Direcci&oacute;n</label>
+<input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+</div>
+<div class="form-group">
+<label for="inputAddress2">Direcci&oacute;n 2</label>
+<input type="text" class="form-control" id="inputAddress2" placeholder="Apartment,
+studio, or floor">
+</div>
+<div class="form-row">
+<div class="form-group col-md-6">
+<label for="inputCity">Ciudad</label>
+<input type="text" class="form-control" id="inputCity">
+</div>
+<div class="form-group col-md-4">
+<label for="inputState">Estado</label>
+<select id="inputState" class="form-control">
+<option selected>Escoje...</option>
+<option>...</option>
+</select>
+</div>
+<div class="form-group col-md-2">
+<label for="inputZip">C&oacute;digo Postal</label>
+<input type="text" class="form-control" id="inputZip">
+</div>
+</div>
+<div class="form-group">
+<div class="form-check">
+<input class="form-check-input" type="checkbox" id="gridCheck">
+<label class="form-check-label" for="gridCheck">
+Activar
+</label>
+</div>
+</div>
+<button type="submit" class="btn btn-primary">Enviar Datos</button>
+</form>
+</div>
+</div>
+</div>
+<div style="text-align: center; width: 100%;">
+  <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.21376829147!2d-73.9878436845936!3d40.75797387932671!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c64c18f1%3A0x42e032488a096c7!2sTimes%20Square!5e0!3m2!1ses!2ses!4v1620000000000!5m2!1ses!2ses" 
+      width="800" 
+      height="450" 
+      style="border:0; max-width: 100%;" 
+      allowfullscreen="" 
+      loading="lazy">
+  </iframe>
+</div>

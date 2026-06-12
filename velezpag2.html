@@ -1,0 +1,170 @@
+<Doctype html>
+    <html>
+         <head>
+              <title>VELEZPAG2</title>
+              <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">             
+         </head>
+        <body>
+    <img src="imagenes/banner reposteria.png" WIDTH="100%" height="50%">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <li class="nav-item active"></li>
+        <a class="navbar-brand" href="index.velez.html">INICIO</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag0.html">PERFIL<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag1.html">PRODUCTOS<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag2.html">PROMOCIONES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag3.html">TUTORIALES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag4.html">REDES SOCIALES<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="velezpag5.html">PEDIDOS<span class="sr-only">(current)</span></a>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0" onsubmit="return redirigir(event)">
+  <input 
+    id="busqueda"
+    class="form-control mr-sm-2" 
+    type="search" 
+    placeholder="Buscar"
+    required
+  >
+
+  <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+    BUSCAR
+  </button>
+</form>
+
+<script>
+function redirigir(e) {
+  e.preventDefault();
+
+  let valor = document.getElementById("busqueda").value.toLowerCase();
+
+  if (valor.includes("inicio")) {
+    window.location.href = "index.velez.html";
+  } else if (valor.includes("articulo")) {
+    window.location.href = "velezpag1.html";
+  } else if (valor.includes("promociones")) {
+    window.location.href = "velezpag2.html";
+  } else if (valor.includes("tutoriales")) {
+    window.location.href = "velezpag3.html";
+  } else if (valor.includes("reseñas") || valor.includes("resenas")) {
+    window.location.href = "velezpag4.html";
+  } else if (valor.includes("pedidos")) {
+    window.location.href = "velezpag5.html";
+  } else if (valor.includes("presentación")) {
+    window.location.href = "velezpag0.html";
+    alert("No se encontró la búsqueda");
+  }
+}
+</script>
+        </div>
+      </nav>
+    <h1 aling=""center">PROMOCIONES</h1>>
+        </body>
+    <html>
+        <h2 align="center"></h2>
+<table width=80% align=center border=5%>
+    <tr>    
+            </ul>
+        </tr>
+        <td><img src="imagenes/pastel de crepas.png" WIDTH="100%"></td>
+        <td>PASTEL DE CREPAS
+            <ul>
+                <li>$500 O 2X$850</li>
+                <li>Sabor de tu eleccion</li>
+                <li>Fruta de tu preferencia</li>
+                <li>Sin exceso de azucares</li>
+                <li>Decoracion elegante</li>
+                <li>Precio accesible</li>
+            </ul>
+        </td>
+        <td><img src="imagenes/mousses.png" WIDTH="100%"></td>
+        <td>MOUSSES
+            <ul>
+                <li>$280 o $450 la docena</li>
+                <li>Sabor a tu eleccion</li>
+                <li>Ingredientes de calidad</li>
+                <li>Elegante</li>
+                <li>Fruta de tu eleccion</li>
+                <li>Precio accesible</li>
+            </ul>
+        </td>
+        <td><img src="imagenes/pie de limon.png"WIDTH="100%"></td>
+        <td>PIE DE LIMON
+            <ul>
+                 <li>$220 o $400x2</li>
+                <li>Sabor de tu eleccion</li>
+                <li>Fruta fresca</li>
+                <li>Precio accesible</li>
+                <li>Para cualquier reunion</li>
+                <li>frutal</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td><img src="imagenes/galletas.png" WIDTH="100%"></td>
+        <td>GALLETAS
+            <ul>
+                <li>$180x12 o $320x24</li>
+                <li>Diferentes sabores</li>
+                <li>Topping de tu eleccion</li>
+                <li>Ingredientes de calidad</li>
+                <li>Sin ecceso de azucares</li>
+                <li>Precios accesibles</li>
+                <li>Para cualquier reunion</li>
+            </ul>
+        </td>
+        <td><img src="imagenes/gelatina.png" WIDTH="100%"></td>
+        <td>GELATINA
+            <ul>
+                <li>$180x1 o $300x2</li>
+                <li>Diferentes sabores</li>
+                <li>Ingredientes de calidad</li>
+                <li>Fruta o postre de tu preferencia</li>
+                <li>Sin ecceso de acucares</li>
+                <li>Precio accesible</li>
+                <li>Todo al gusto del cliente</li>
+            </ul>
+        </td>
+        <td><img src="Imagenes/churros.png" WIDTH="100%"></td>
+        <td>CHURROS
+            <ul>
+                <li>$120X12 o $200X24</li>
+                <li>Cubiertos de azucar y canela</li>
+                <li>Topping de tu preferencia</li>
+                <li>Con chocolate o lechera</li>
+                <li>Precio accesible</li>
+                <li>Para cualquier reuinion</li>
+                <li>Ingredientes de calidad</li>
+            </ul>
+        </td>
+    </tr>
+</table>
+<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+<table width=70% align=center border=5%>
+    <tr align=center>
+        <td width=10%><a href="index.velez.html">INICIO</a></td>
+        <td width=10%><a href="velezpag1.html">PRODUCTOS</a></td>
+        <td width=10%><a href="velezpag2.html">PROMOCIONES</a></td>
+        <td width=10%><a href="velezpag3.html">TUTORIALES</a></td>
+        <td width=10%><a href="velezpag4.html">REDES SOCIALES</a></td>
+           </tr>
+         </table></br>
+</body>
+    </html>
